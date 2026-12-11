@@ -57,6 +57,68 @@ Object metadata and properties
 Object metadata contains additional information abouteach object in an S3 bucket. It includes attributes like content type, cache control, encryption settings, 
 and custom metadata. These properties help in managing and organizing objects within the bucket.
 
+1. S3 Object Metadata
+
+Definition: Object metadata is information that describes an object stored in an S3 bucket. It provides details about the object without needing to download its actual content.
+
+There are two main types:
+
+A. System-defined metadata (AWS-managed metadata)
+
+Definition: System-defined metadata contains information maintained by AWS or specified through supported upload settings. It describes the object's characteristics and how it should be handled.
+
+Examples:
+
+    - Content-Type – identifies the file format, such as image/jpeg.
+    - Content-Length – specifies the object size in bytes.
+    - ETag – identifies the object's entity tag.
+    - Last-Modified – indicates when the object was last modified.
+    - Content-Encoding – specifies the encoding applied to the object.
+    - Cache-Control – defines caching behavior.
+
+B. User-defined metadata
+
+Definition: User-defined metadata is custom information provided by the user during object upload to describe additional details about the object.
+
+Examples:
+
+    x-amz-meta-environment = production
+    x-amz-meta-owner       = devops-team
+    x-amz-meta-project     = image-processing
+
+
+Important points:
+
+    - Provided by the user during upload.
+    - Stored as key-value pairs.
+    - Cannot be directly modified after upload.
+    - To change it, copy the object and replace its metadata.
+
+S3 Object Tags
+
+Definition: Object tags are key-value pairs assigned to individual S3 objects to classify, organize, and manage them. They can also be used to automate storage and management operations.
+
+Example:
+
+    environment = production
+    department  = finance
+    processing  = completed
+
+
+Important points:
+
+    - Maximum of 10 tags per object.
+    - Tags can be added, modified, or deleted after upload.
+    - Can be used in Lifecycle policies.
+    - Can be used in IAM and bucket policies.
+    - Useful for cost allocation and automation.
+Real-world example: Automatically transition objects tagged environment=archive to S3 Glacier storage using a Lifecycle rule.
+
+<img width="980" height="601" alt="image" src="https://github.com/user-attachments/assets/d9893c48-a7cc-4e88-a5b9-7c78055995cd" />
+
+<img width="991" height="306" alt="image" src="https://github.com/user-attachments/assets/9530c823-6675-42a2-b04a-d5162d672d37" />
+
+
 File formats and object encryption
 
 S3 supports various file formats, including text files, images, videos, and more. You can encrypt objects stored in S3 using server-side encryption (SSE). 
