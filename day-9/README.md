@@ -134,6 +134,9 @@ Multipart uploads
 Multipart uploads provide a mechanism for uploading large objects in parts, which improves performance and resiliency. You can upload each part in parallel and then
 combine them to create the complete object. Multipart uploads also enable resumable uploads in case of failures.
 
+<img width="836" height="436" alt="image" src="https://github.com/user-attachments/assets/31a53766-30dc-405f-8f90-6f9e2820b2cb" />
+
+
 Managing large datasets with S3 Batch Operations
 
 S3 Batch Operations is a feature that allows you to perform bulk operations on large numbers of objects in an S3 bucket. 
