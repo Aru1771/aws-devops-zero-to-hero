@@ -139,6 +139,9 @@ combine them to create the complete object. Multipart uploads also enable resuma
 
 Managing large datasets with S3 Batch Operations
 
+
+
+S3 Batch Operations
 S3 Batch Operations is a feature that allows you to perform bulk operations on large numbers of objects in an S3 bucket. 
 It provides an efficient way to automate tasks such as copying objects, tagging, and restoring archived data.
 
@@ -163,6 +166,16 @@ The workflow:
     6. AWS processes the objects.
     7. Review the completion report.
 
+S3 Batch Operations allow you to perform large-scale batch operations on objects, such as copying, tagging, or deleting, across multiple buckets. It simplifies managing large
+datasets and automates tasks that would otherwise be time-consuming.
+
+<img width="1013" height="570" alt="image" src="https://github.com/user-attachments/assets/59b4d393-5bac-401f-acd6-729c598e90ec" />
+
+<img width="991" height="708" alt="image" src="https://github.com/user-attachments/assets/f9b05b96-48ea-42b2-9e16-c0624b00a73a" />
+
+<img width="971" height="718" alt="image" src="https://github.com/user-attachments/assets/720a9e9d-79a6-4a24-8d2b-418cb6f2d46d" />
+
+
 ## Advanced S3 Bucket Features
 
 S3 Storage Classes
@@ -181,17 +194,6 @@ S3 Event Notifications and Triggers
 
 S3 event notifications allow you to configure actions when specific events occur in an S3 bucket. For example, you can trigger AWS Lambda functions, send messages to Amazon
 Simple Queue Service (SQS), or invoke other services using Amazon SNS when an object is created or deleted.
-
-S3 Batch Operations
-
-S3 Batch Operations allow you to perform large-scale batch operations on objects, such as copying, tagging, or deleting, across multiple buckets. It simplifies managing large
-datasets and automates tasks that would otherwise be time-consuming.
-
-<img width="1013" height="570" alt="image" src="https://github.com/user-attachments/assets/59b4d393-5bac-401f-acd6-729c598e90ec" />
-
-<img width="991" height="708" alt="image" src="https://github.com/user-attachments/assets/f9b05b96-48ea-42b2-9e16-c0624b00a73a" />
-
-<img width="971" height="718" alt="image" src="https://github.com/user-attachments/assets/720a9e9d-79a6-4a24-8d2b-418cb6f2d46d" />
 
 
 
