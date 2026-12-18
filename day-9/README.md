@@ -142,6 +142,27 @@ Managing large datasets with S3 Batch Operations
 S3 Batch Operations is a feature that allows you to perform bulk operations on large numbers of objects in an S3 bucket. 
 It provides an efficient way to automate tasks such as copying objects, tagging, and restoring archived data.
 
+S3 Batch Operations is an AWS feature that lets you execute bulk operations against a large collection of S3 objects.
+
+The important components are:
+
+    1. S3 Bucket: Contains the objects you want to process.
+    2. Manifest: A list of objects that identifies which objects the job should process.
+    3. Batch Operations Job: Defines the operation and configuration.
+    4. IAM Role: Gives S3 Batch Operations permission to access the objects and perform the requested operation.
+    5. Operation: The actual task, such as tagging, copying or restoring.
+    6. Completion Report: Records the outcome for each object processed.
+
+The workflow:
+
+    1. Create or generate a manifest.
+    2. Create an S3 Batch Operations job.
+    3. Select the operation.
+    4. Configure the IAM role.
+    5. Review and confirm the job.
+    6. AWS processes the objects.
+    7. Review the completion report.
+
 ## Advanced S3 Bucket Features
 
 S3 Storage Classes
