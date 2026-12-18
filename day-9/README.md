@@ -187,6 +187,20 @@ S3 Batch Operations
 S3 Batch Operations allow you to perform large-scale batch operations on objects, such as copying, tagging, or deleting, across multiple buckets. It simplifies managing large
 datasets and automates tasks that would otherwise be time-consuming.
 
+<img width="1013" height="570" alt="image" src="https://github.com/user-attachments/assets/59b4d393-5bac-401f-acd6-729c598e90ec" />
+
+<img width="991" height="708" alt="image" src="https://github.com/user-attachments/assets/f9b05b96-48ea-42b2-9e16-c0624b00a73a" />
+
+<img width="971" height="718" alt="image" src="https://github.com/user-attachments/assets/720a9e9d-79a6-4a24-8d2b-418cb6f2d46d" />
+
+
+
+# Interview tip
+
+* If an interviewer asks how you would select millions of objects, say:
+
+* "I would use S3 Inventory to generate the object list and use that Inventory report as the manifest for S3 Batch Operations."
+
 ## Security and Compliance in S3 Buckets
 
 S3 bucket security considerations
